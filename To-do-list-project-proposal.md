@@ -5,7 +5,7 @@ Welcome to the react-to-do-list-project wiki!
 **Project Name** : toDoListApp
 
 **What and why**:
-(to be confirmed)
+* (to be confirmed)
 
 **Project Member**:
 * Anthony Mills
@@ -17,8 +17,8 @@ Welcome to the react-to-do-list-project wiki!
 * https://www.npmjs.com/package/react-drag-and-drop
 * https://www.npmjs.com/package/react-copy-to-clipboard
 
-**Rough breakdown of tasks**
-(to be confirmed)
+**Rough breakdown of tasks
+* (to be confirmed)
 
-Rudimentary/Preliminary mockup of project using ANY visualization tool (Figma, Balsamiq, Photoshop, MS Paint, Pencil and paper)
-(to be confirmed)
+**Rudimentary/Preliminary mockup of project
+* (to be confirmed)

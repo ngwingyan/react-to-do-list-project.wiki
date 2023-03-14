@@ -5,7 +5,7 @@ Welcome to the react-to-do-list-project wiki!
 **Project Name** : toDoListApp
 
 **What and why**:
-* (to be confirmed)
+* (to be confirmed) (draft: to create a to-do list web application using Nodejs and react, allowing our busy users to jot down daily tasks and check it off so that everything can be put in one place to prioritize and users can ease their mind. 
 
 **Project Member**:
 * Anthony Mills
@@ -17,8 +17,8 @@ Welcome to the react-to-do-list-project wiki!
 * https://www.npmjs.com/package/react-drag-and-drop
 * https://www.npmjs.com/package/react-copy-to-clipboard
 
-**Rough breakdown of tasks
+**Rough breakdown of tasks**
 * (to be confirmed)
 
-**Rudimentary/Preliminary mockup of project
+**Rudimentary/Preliminary mockup of project**
 * (to be confirmed)

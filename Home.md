@@ -3,7 +3,7 @@
 **Project Name** : toDoListApp
 
 **What and why**:
-* (to be confirmed) (draft: to create a to-do list web application using Nodejs and react, allowing our busy users to jot down daily tasks and check it off so that everything can be put in one place to prioritize and users can ease their mind. 
+* to create a to-do list web application using Nodejs, react and api, allowing our busy users to jot down daily tasks and check it off so that everything can be put in one place to prioritize and users can ease their mind with inspirational quotes from API.
 
 **Project Member**:
 * Anthony Mills

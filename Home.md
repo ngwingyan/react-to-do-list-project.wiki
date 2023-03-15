@@ -19,7 +19,7 @@ via https://today.zenquotes.io/
 
 2) by Inspirational quotes
 
-3) possible alternative - https://developers.google.com/tasks/overview
+3) Possible alternative - https://developers.google.com/tasks/overview
 
 **Proposed NPM Package**
 * https://www.npmjs.com/package/react-drag-and-drop

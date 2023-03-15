@@ -11,6 +11,14 @@
 * Vlad Bargaoanu
 * Winnie Ng
 
+**Proposed Get Calls**
+via https://today.zenquotes.io/
+
+1) by Keywords: courage, dreams, future, happiness, inspiration, kindness, life, success, today
+#createArray to store keywords to be accessed via link in api
+
+2) by Inspirational quotes
+
 **Proposed NPM Package**
 * https://www.npmjs.com/package/react-drag-and-drop
 * https://www.npmjs.com/package/react-copy-to-clipboard

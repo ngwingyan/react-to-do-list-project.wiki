@@ -29,4 +29,4 @@ via https://today.zenquotes.io/
 * (to be confirmed)
 
 **Rudimentary/Preliminary mockup of project**
-* (to be confirmed)
+https://files.slack.com/files-pri/T045MQHNWPR-F04U2FDQPRB/todo_app_wireframe.png

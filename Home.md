@@ -23,7 +23,7 @@
 4) (update Mar 22) (confirmed) World Time API - http://worldtimeapi.org/pages/examples
 
 **Proposed NPM Package**
-* (update Mar 22) (confirmed) https://react-dnd.github.io/react-dnd/examples/sortable/simple
+* (update Mar 22) (confirmed) https://www.npmjs.com/package/react-dnd
 * (update mar 22) (confirmed) https://www.npmjs.com/package/react-icons
 
 **Rough breakdown of tasks**

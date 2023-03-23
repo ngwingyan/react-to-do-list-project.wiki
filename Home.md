@@ -17,13 +17,15 @@ via https://today.zenquotes.io/
 1) by Keywords: courage, dreams, future, happiness, inspiration, kindness, life, success, today
 #createArray to store keywords to be accessed via link in api
 
-2) by Inspirational quotes
+2) (update Mar 22) (confirmed) by Inspirational quotes
 
 3) Possible alternative - https://developers.google.com/tasks/overview
 
+4) (update Mar 22) (confirmed) World Time API - http://worldtimeapi.org/pages/examples
+
 **Proposed NPM Package**
-* https://www.npmjs.com/package/react-drag-and-drop
-* https://www.npmjs.com/package/react-copy-to-clipboard
+* (update Mar 22) (confirmed) https://react-dnd.github.io/react-dnd/examples/sortable/simple
+* (update mar 22) (confirmed) https://www.npmjs.com/package/react-icons
 
 **Rough breakdown of tasks**
 * (to be confirmed)

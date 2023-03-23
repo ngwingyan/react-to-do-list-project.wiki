@@ -12,8 +12,8 @@
 * Winnie Ng
 
 **Proposed Get Calls**
-via https://today.zenquotes.io/
 
+via https://today.zenquotes.io/
 1) by Keywords: courage, dreams, future, happiness, inspiration, kindness, life, success, today
 #createArray to store keywords to be accessed via link in api
 

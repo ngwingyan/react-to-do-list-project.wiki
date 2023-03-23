@@ -13,11 +13,10 @@
 
 **Proposed Get Calls**
 
-via https://today.zenquotes.io/
 1) by Keywords: courage, dreams, future, happiness, inspiration, kindness, life, success, today
-#createArray to store keywords to be accessed via link in api
+#createArray to store keywords to be accessed via link in api - via https://today.zenquotes.io/
 
-2) (update Mar 22) (confirmed) by Inspirational quotes
+2) (update Mar 22) (confirmed) by Inspirational quotes - via https://today.zenquotes.io/
 
 3) Possible alternative - https://developers.google.com/tasks/overview
 
